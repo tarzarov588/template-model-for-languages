@@ -1,0 +1,14 @@
+BASE_DOCUMENTATION {
+ $Project {
+     nameCreator: 
+     nameLanguage:
+     E-mail:
+     gitRepos:
+     }
+     $Language {
+        versionLanguage:
+        versionStatus:
+        extensionLanguage:
+        packageLanguage:
+        }
+     }  
